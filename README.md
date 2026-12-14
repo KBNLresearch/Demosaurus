@@ -1,3 +1,9 @@
+## Migration notice
+
+This repository has moved to Codeberg.
+
+<https://codeberg.org/KBNLresearch/Demosaurus>
+
 # Demosaurus
 
 Demo web application: automated support for author attribution (thesaureren) and subject indexing
